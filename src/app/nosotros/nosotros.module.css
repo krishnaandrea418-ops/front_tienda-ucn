@@ -1,0 +1,53 @@
+.nosotrosContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.nosotrosContent {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.nosotrosTitle {
+    grid-column: 1 / -1;
+    text-align: center;
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 4rem 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.nosotrosCard {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cardTitle {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+.cardText {
+    line-height: 1.6;
+    color: #666;
+}
+
+.valoresList {
+    line-height: 1.6;
+    color: #666;
+    list-style-position: inside;
+}
+
+.valoresList li {
+    margin-bottom: 0.5rem;
+}
